@@ -2,7 +2,9 @@
 
 A BB plugin for macOS. It adds a **Disk** tab to the right panel of a thread, with a map of what takes up space on your Mac. Mark files and folders as you go, then send the ones you're unsure about to the thread's draft and ask your agent. The plugin never deletes anything.
 
-![The map of a folder with its file list](screenshots/overview.png)
+![The map scans a folder, you mark what you don't recognize, the agent checks the list and removes what you agree to, and the map shows 12 GiB less](screenshots/demo.gif)
+
+*Recorded on a made-up folder with a scripted agent. The recording ran in a sandbox without live updates, so the map is refreshed by hand; normally it updates by itself.*
 
 ## Install
 
