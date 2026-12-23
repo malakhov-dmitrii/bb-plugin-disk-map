@@ -1,0 +1,63 @@
+{
+  "name": "bb-plugin-disk-map",
+  "version": "0.5.0",
+  "description": "See what fills your Mac's disk on a live map, mark what can go, and hand the list to your agent.",
+  "license": "MIT",
+  "author": "Dmitrii Malakhov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malakhov-dmitrii/bb-plugin-disk-map.git"
+  },
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "macos",
+    "disk-usage",
+    "disk-space",
+    "storage",
+    "cleanup",
+    "sunburst",
+    "large-files"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Disk Map",
+    "description": "See what fills your Mac's disk on a live map, mark what can go, and hand the list to your agent.",
+    "branding": {
+      "icon": "HardDrive"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "bbMarketplace": {
+    "category": "utilities",
+    "screenshots": [
+      "./screenshots/overview.png",
+      "./screenshots/to-discuss.png"
+    ]
+  },
+  "scripts": {
+    "native": "sh native.sh",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test *.test.mjs",
+    "build": "npm run native && bb plugin build ."
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "better-sqlite3": "^13.0.3",
+    "cron-parser": "^5.5.0",
+    "hono": "^4.11.9",
+    "typescript": "^5.7.0"
+  }
+}
