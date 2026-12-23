@@ -27,7 +27,10 @@
     "name": "Disk Map",
     "description": "See what fills your Mac's disk on a live map, mark what can go, and hand the list to your agent.",
     "branding": {
-      "icon": "HardDrive"
+      "icon": "./assets/icon.svg",
+      "experimental_icons": {
+        "disk": "./assets/icon.svg"
+      }
     },
     "server": "./server.ts",
     "app": "./app.tsx",

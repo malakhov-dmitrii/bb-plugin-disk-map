@@ -423,7 +423,7 @@ export default definePluginApp((app) => {
     availability: "fixed",
     id: "disk",
     title: "Disk",
-    icon: "HardDrive",
+    icon: "disk-map/disk",
     layout: "flush",
     component: DiskPanel,
   });
